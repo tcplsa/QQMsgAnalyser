@@ -57,6 +57,8 @@ def main():
             tfidf = 0
         elif arg == "fast":
             fast = 1
+        elif arg == "monthly":
+            monthly = "pulse"
         elif arg.startswith('--monthly='):
             monthly = arg.split('=', 1)[1]
         elif arg.startswith('--max-months='):
@@ -77,6 +79,10 @@ def main():
     if not (style or timeslice or tfidf or monthly != "disable"):
         print("Error: no analysis enabled.")
         print("Using --help for more information.")
+        sys.exit(1)
+        
+    if monthly != "avg" and monthly != "pulse":
+        print("Error: unknown option " + arg)
         sys.exit(1)
 
     project_root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
