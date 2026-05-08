@@ -1,0 +1,26 @@
+# ── 输出文件（可重新生成） ──
+outputs/
+
+# ── 原始聊天数据（敏感，不应提交） ──
+data/
+
+# ── Python 缓存 ──
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── 调试/临时文件 ──
+scripts/debug_*.txt
+scripts/check_*.txt
+scripts/debug_*.py
+*.log
+
+# ── IDE / 系统文件 ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
